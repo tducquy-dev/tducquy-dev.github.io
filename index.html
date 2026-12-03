@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách Quyền riêng tư &amp; Điều khoản – Nhật Vận (tuvi.nhatvan.app)</title>
+  <style>
+    :root {
+      --bg: #0f1014;
+      --card: #181a21;
+      --border: #2a2d38;
+      --text: #ece9e1;
+      --muted: #b1aba0;
+      --gold: #d9b166;
+      --accent: #e5c47f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 24px;
+    }
+    h1, h2, h3 { color: var(--gold); line-height: 1.35; }
+    h1 { margin-top: 0; font-size: 1.7rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      background: rgba(217, 177, 102, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(217, 177, 102, 0.35);
+      border-radius: 999px;
+      padding: 2px 12px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    .lang-nav { display: flex; gap: 12px; margin: 12px 0 24px; flex-wrap: wrap; }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .contact {
+      background: rgba(217, 177, 102, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 6px;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+    code { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <span class="badge">Nhật Vận · tuvi.nhatvan.app</span>
+  <h1>Chính sách Quyền riêng tư &amp; Điều khoản Sử dụng</h1>
+  <p class="meta">Cập nhật lần cuối: 03/12/2026 &middot; Áp dụng cho ứng dụng Android <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>)</p>
+
+  <nav class="lang-nav" aria-label="Language jump">
+    <a href="#vi">Tiếng Việt</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <section id="vi">
+    <h2>1. Tổng quan &amp; Nguyên tắc Offline-First</h2>
+    <p>
+      <strong>Nhật Vận</strong> là ứng dụng xem Lịch Âm Dương, Tử Vi Đẩu Số, Bát Tự, Phong Thủy và Văn Khấn cổ truyền.
+      Ứng dụng hoạt động theo nguyên tắc <strong>xử lý trực tiếp trên thiết bị (offline-first)</strong>. Chúng tôi không vận hành máy chủ lưu trữ thông tin cá nhân và không bán hay chia sẻ hồ sơ cá nhân của bạn cho bất kỳ bên thứ ba nào.
+    </p>
+
+    <h2>2. Dữ liệu do người dùng nhập (Lưu 100% cục bộ trên máy)</h2>
+    <ul>
+      <li><strong>Hồ sơ cá nhân &amp; gia đình:</strong> Họ tên, giới tính, ngày giờ sinh, kinh độ/nơi sinh do bạn nhập chỉ được lưu cục bộ trong bộ nhớ ứng dụng trên thiết bị để lập lá số Tử Vi, Bát Tự và xem ngày tốt.</li>
+      <li><strong>Sổ Giỗ, Sự kiện cá nhân &amp; Văn khấn:</strong> Tên người thân, ngày giỗ âm/dương, họ gia chủ và địa chỉ hiển thị trong bài văn khấn chỉ lưu trên thiết bị của bạn.</li>
+      <li><strong>Tắt sao lưu đám mây (Android Backup):</strong> Ứng dụng cấu hình <code>android:allowBackup="false"</code> và loại trừ toàn bộ dữ liệu trong <code>data_extraction_rules.xml</code>, bảo đảm dữ liệu ngày sinh và gia đình không bị tự động sao lưu lên đám mây hoặc chuyển sang thiết bị khác.</li>
+    </ul>
+
+    <h2>3. Quyền truy cập thiết bị &amp; Dịch vụ bên thứ ba</h2>
+    <ul>
+      <li><strong>Vị trí gần đúng (<code>ACCESS_COARSE_LOCATION</code>):</strong> Chỉ được yêu cầu khi bạn chủ động bấm nút lấy vị trí hiện tại để xác định kinh độ địa phương lúc tính giờ Mặt Trời thật / nơi sinh. Tọa độ không được lưu vết hay gửi về máy chủ của chúng tôi.</li>
+      <li><strong>Bản đồ OpenStreetMap (<code>INTERNET</code>):</strong> Khi bạn mở màn chọn nơi sinh trên bản đồ, ứng dụng tải các ô bản đồ của khu vực đang xem trực tiếp từ máy chủ OpenStreetMap.</li>
+      <li><strong>Quảng cáo Google AdMob:</strong> Bản miễn phí hiển thị quảng cáo không cá nhân hóa (<code>nonPersonalizedAds: true</code>) do Google LLC cung cấp. SDK Google Mobile Ads có thể tự động thu thập Advertising ID, địa chỉ IP gần đúng và thông tin chẩn đoán thiết bị để hiển thị và đo lường quảng cáo theo <a href="https://policies.google.com/privacy" style="color:var(--accent)">Chính sách quyền riêng tư của Google</a>. Ứng dụng tuyệt đối không đưa tên hay ngày giờ sinh của bạn vào yêu cầu quảng cáo.</li>
+      <li><strong>Mua hàng trong ứng dụng (Google Play Billing &amp; RevenueCat):</strong> Các gói nâng cấp VIP (Gói Năm / Trọn đời) được thanh toán qua Google Play và đồng bộ trạng thái quyền lợi qua RevenueCat Inc. bằng mã định danh ứng dụng ẩn danh; không liên kết với dữ liệu ngày giờ sinh.</li>
+      <li><strong>Thông báo cục bộ &amp; Hẹn giờ chính xác (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Chỉ dùng để lên lịch nhắc ngày Rằm, Mùng 1, ngày Giỗ và giờ Hoàng Đạo ngay trên thiết bị, kể cả khi không có mạng.</li>
+      <li><strong>Đọc văn bản (TTS hệ thống):</strong> Khi bạn bấm nghe bản tin ngày mới, văn bản được gửi tới bộ tổng hợp giọng nói cài đặt sẵn trên thiết bị Android của bạn.</li>
+    </ul>
+
+    <h2>4. Quyền kiểm soát &amp; Xóa dữ liệu</h2>
+    <p>
+      Vì toàn bộ hồ sơ, sự kiện và địa chỉ văn khấn chỉ nằm trên thiết bị của bạn, bạn có toàn quyền sửa hoặc xóa bất kỳ lúc nào ngay trong ứng dụng, hoặc xóa sạch toàn bộ dữ liệu bằng cách gỡ cài đặt ứng dụng khỏi điện thoại.
+    </p>
+
+    <h2>5. Đối tượng người dùng</h2>
+    <p>
+      Ứng dụng dành cho người dùng trưởng thành quan tâm đến văn hóa lịch pháp và phong thủy Á Đông, không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.
+    </p>
+
+    <h2>6. Điều khoản sử dụng &amp; Miễn trừ trách nhiệm</h2>
+    <p>
+      Toàn bộ nội dung Tử Vi, Bát Tự, Phong Thủy, Lịch ngày tốt xấu và Văn khấn trong Nhật Vận mang tính chất tham khảo văn hóa truyền thống và chiêm nghiệm cá nhân, không thay thế cho tư vấn y tế, pháp lý hay tài chính chuyên nghiệp.
+    </p>
+
+    <div class="contact">
+      <strong>Liên hệ &amp; Hỗ trợ quyền riêng tư:</strong><br />
+      Nhà phát triển ứng dụng Nhật Vận &middot; Email: <a href="mailto:tducquy@gmail.com" style="color:var(--accent)">tducquy@gmail.com</a>
+    </div>
+  </section>
+
+  <hr />
+
+  <section id="en">
+    <h2>Privacy Policy &amp; Terms of Use (English)</h2>
+    <p>
+      <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>) is an offline-first Vietnamese &amp; East Asian Lunar Calendar, Destiny Chart (Zi Wei Dou Shu / BaZi), Feng Shui, and Traditional Prayer application.
+    </p>
+    <ul>
+      <li><strong>On-device storage only:</strong> All birth profiles, family memorial dates, personal events, and prayer details entered by the user are stored strictly locally on the user's device. Android cloud backup and device transfer are disabled (<code>allowBackup="false"</code>). We do not run a backend server to collect personal birth data.</li>
+      <li><strong>Approximate Location:</strong> Requested only when you explicitly tap to detect your current location for birth-longitude calculation; never stored remotely.</li>
+      <li><strong>Third-party services:</strong>
+        <ul>
+          <li><em>OpenStreetMap</em> tiles are fetched when viewing the birth-place map picker.</li>
+          <li><em>Google AdMob</em> serves non-personalized ads (<code>nonPersonalizedAds: true</code>) in the free tier; Google's SDK may process device Advertising ID and diagnostics per Google's Privacy Policy. Birth profile data is never included in ad requests.</li>
+          <li><em>Google Play Billing &amp; RevenueCat</em> process optional VIP subscriptions/lifetime purchases using anonymous app user IDs.</li>
+        </ul>
+      </li>
+      <li><strong>Local Notifications &amp; Exact Alarms:</strong> Used strictly on-device to remind you of lunar dates, memorials, and auspicious hours offline.</li>
+      <li><strong>Data Deletion:</strong> Delete individual records inside the app or uninstall the app to permanently remove all local data.</li>
+      <li><strong>Disclaimer:</strong> All astrological, feng shui, and cultural content is provided for traditional reference and personal reflection only, not as medical, legal, or financial advice.</li>
+    </ul>
+    <p>Contact: <a href="mailto:tducquy@gmail.com" style="color:var(--accent)">tducquy@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
