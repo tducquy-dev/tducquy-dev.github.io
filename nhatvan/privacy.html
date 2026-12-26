@@ -69,7 +69,7 @@
 <main>
   <span class="badge">Nhật Vận · tuvi.nhatvan.app</span>
   <h1>Chính sách Quyền riêng tư &amp; Điều khoản Sử dụng</h1>
-  <p class="meta">Cập nhật lần cuối: 03/12/2026 &middot; Áp dụng cho ứng dụng Android <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>)</p>
+  <p class="meta">Cập nhật lần cuối: 26/12/2026 &middot; Áp dụng cho ứng dụng Android <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>)</p>
 
   <nav class="lang-nav" aria-label="Language jump">
     <a href="/">← Trang chủ / All Apps</a>
@@ -78,47 +78,88 @@
   </nav>
 
   <section id="vi">
-    <h2>1. Tổng quan &amp; Nguyên tắc Offline-First</h2>
+    <h2>1. Tổng quan</h2>
     <p>
-      <strong>Nhật Vận</strong> là ứng dụng xem Lịch Âm Dương, Tử Vi Đẩu Số, Bát Tự, Phong Thủy và Văn Khấn cổ truyền.
-      Ứng dụng hoạt động theo nguyên tắc <strong>xử lý trực tiếp trên thiết bị (offline-first)</strong>. Chúng tôi không vận hành máy chủ lưu trữ thông tin cá nhân và không bán hay chia sẻ hồ sơ cá nhân của bạn cho bất kỳ bên thứ ba nào.
+      <strong>Nhật Vận</strong> là ứng dụng xem Lịch Âm Dương, Tử Vi Đẩu Số, Bát Tự, Phong Thủy và Văn Khấn cổ truyền của nhà phát triển CloudFreeLabs.
+      Ứng dụng <strong>xử lý trực tiếp trên thiết bị (offline-first)</strong>: chúng tôi không vận hành máy chủ lưu thông tin cá nhân, không bán và không tự gửi hồ sơ của bạn cho bên thứ ba nào.
+      Hồ sơ và kết quả xem chỉ ra khỏi ứng dụng khi chính bạn bấm Chia sẻ, Sao chép, Thêm vào lịch (mục 4) hoặc dùng chức năng nghe đọc (mục 3).
     </p>
 
-    <h2>2. Dữ liệu do người dùng nhập (Lưu 100% cục bộ trên máy)</h2>
+    <h2>2. Dữ liệu bạn nhập (chỉ lưu trên máy)</h2>
     <ul>
-      <li><strong>Hồ sơ cá nhân &amp; gia đình:</strong> Họ tên, giới tính, ngày giờ sinh, kinh độ/nơi sinh do bạn nhập chỉ được lưu cục bộ trong bộ nhớ ứng dụng trên thiết bị để lập lá số Tử Vi, Bát Tự và xem ngày tốt.</li>
-      <li><strong>Sổ Giỗ, Sự kiện cá nhân &amp; Văn khấn:</strong> Tên người thân, ngày giỗ âm/dương, họ gia chủ và địa chỉ hiển thị trong bài văn khấn chỉ lưu trên thiết bị của bạn.</li>
-      <li><strong>Tắt sao lưu đám mây (Android Backup):</strong> Ứng dụng cấu hình <code>android:allowBackup="false"</code> và loại trừ toàn bộ dữ liệu trong <code>data_extraction_rules.xml</code>, bảo đảm dữ liệu ngày sinh và gia đình không bị tự động sao lưu lên đám mây hoặc chuyển sang thiết bị khác.</li>
+      <li><strong>Hồ sơ cá nhân &amp; gia đình:</strong> họ tên, giới tính, ngày giờ sinh, nơi sinh và kinh độ, dùng để lập lá số Tử Vi, Bát Tự và xem ngày tốt.</li>
+      <li><strong>Sổ giỗ, sự kiện &amp; văn khấn:</strong> tên người thân, ngày giỗ âm/dương, sự kiện cá nhân, ngày tốt đã lưu, ghi chú, họ gia chủ và địa chỉ hiển thị trong bài văn khấn.</li>
+      <li><strong>Nhật ký nghiệm lý:</strong> những dòng bạn tự ghi cho từng hồ sơ trong màn Vận Trình &amp; Dòng Thời Gian.</li>
+      <li><strong>Thiệp chúc Tết:</strong> tên người nhận, người gửi và lời chúc chỉ nằm trong bộ nhớ khi màn thiệp đang mở, không được lưu lại.</li>
+      <li><strong>Cài đặt:</strong> ngôn ngữ, giao diện, hình đại diện, cài đặt nhắc, trạng thái gói VIP và số lượt dùng trong ngày.</li>
     </ul>
 
     <h2>3. Quyền truy cập thiết bị &amp; Dịch vụ bên thứ ba</h2>
     <ul>
-      <li><strong>Vị trí gần đúng (<code>ACCESS_COARSE_LOCATION</code>):</strong> Chỉ được yêu cầu khi bạn chủ động bấm nút lấy vị trí hiện tại để xác định kinh độ địa phương lúc tính giờ Mặt Trời thật / nơi sinh. Tọa độ không được lưu vết hay gửi về máy chủ của chúng tôi.</li>
-      <li><strong>Bản đồ OpenStreetMap (<code>INTERNET</code>):</strong> Khi bạn mở màn chọn nơi sinh trên bản đồ, ứng dụng tải các ô bản đồ của khu vực đang xem trực tiếp từ máy chủ OpenStreetMap.</li>
-      <li><strong>Quảng cáo Google AdMob:</strong> Bản miễn phí hiển thị quảng cáo không cá nhân hóa (<code>nonPersonalizedAds: true</code>) do Google LLC cung cấp. SDK Google Mobile Ads có thể tự động thu thập Advertising ID, địa chỉ IP gần đúng và thông tin chẩn đoán thiết bị để hiển thị và đo lường quảng cáo theo <a href="https://policies.google.com/privacy" style="color:var(--accent)">Chính sách quyền riêng tư của Google</a>. Ứng dụng tuyệt đối không đưa tên hay ngày giờ sinh của bạn vào yêu cầu quảng cáo.</li>
-      <li><strong>Mua hàng trong ứng dụng (Google Play Billing &amp; RevenueCat):</strong> Các gói nâng cấp VIP (Gói Năm / Trọn đời) được thanh toán qua Google Play và đồng bộ trạng thái quyền lợi qua RevenueCat Inc. bằng mã định danh ứng dụng ẩn danh; không liên kết với dữ liệu ngày giờ sinh.</li>
-      <li><strong>Thông báo cục bộ &amp; Hẹn giờ chính xác (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Chỉ dùng để lên lịch nhắc ngày Rằm, Mùng 1, ngày Giỗ và giờ Hoàng Đạo ngay trên thiết bị, kể cả khi không có mạng.</li>
-      <li><strong>Đọc văn bản (TTS hệ thống):</strong> Khi bạn bấm nghe bản tin ngày mới, văn bản được gửi tới bộ tổng hợp giọng nói cài đặt sẵn trên thiết bị Android của bạn.</li>
+      <li><strong>Vị trí gần đúng (<code>ACCESS_COARSE_LOCATION</code>):</strong> chỉ được yêu cầu khi bạn bấm nút lấy vị trí hiện tại, để đưa bản đồ về gần bạn khi chọn nơi sinh. Nếu bạn xác nhận điểm đó là nơi sinh, tọa độ được lưu trong hồ sơ trên máy. Ứng dụng không gửi tọa độ cho chúng tôi.</li>
+      <li><strong>Bản đồ chọn nơi sinh (<code>INTERNET</code>):</strong> nếu phiên bản bạn dùng có nút chọn trên bản đồ, khi bạn mở màn này ứng dụng tải các ô bản đồ của khu vực đang xem từ nhà cung cấp bản đồ MapTiler (dữ liệu OpenStreetMap). Nhà cung cấp nhìn thấy địa chỉ IP và vùng bản đồ đang xem, không nhận tên hay ngày giờ sinh của bạn.</li>
+      <li><strong>Kiểm tra ứng dụng nhắn tin đã cài:</strong> khi bạn mở khung Chia sẻ, ứng dụng hỏi Android xem các ứng dụng trong một danh sách cố định (Zalo, Messenger, Facebook, WhatsApp, Telegram, Viber, WeChat, LINE, Instagram) có trên máy không, để chỉ hiện nút dùng được. Kết quả không được lưu và không gửi đi đâu. Ứng dụng không xin quyền xem toàn bộ ứng dụng đã cài.</li>
+      <li><strong>Quảng cáo Google AdMob:</strong> bản miễn phí hiển thị quảng cáo không cá nhân hóa (<code>nonPersonalizedAds: true</code>) do Google LLC cung cấp; video có thưởng chỉ phát khi bạn chọn xem. SDK Google Mobile Ads tự động thu thập và chia sẻ với Google: Advertising ID và mã nhận dạng thiết bị, địa chỉ IP (có thể dùng để ước lượng vị trí gần đúng), tương tác với ứng dụng và quảng cáo, thông tin sự cố và chẩn đoán; dùng để hiển thị và đo lường quảng cáo, phân tích và chống gian lận theo <a href="https://policies.google.com/privacy" style="color:var(--accent)">Chính sách quyền riêng tư của Google</a>. Ứng dụng không đưa tên hay ngày giờ sinh của bạn vào yêu cầu quảng cáo.</li>
+      <li><strong>Mua hàng trong ứng dụng (Google Play Billing &amp; RevenueCat):</strong> gói VIP Năm và VIP Trọn đời được thanh toán qua Google Play. Trạng thái quyền lợi được đồng bộ qua RevenueCat Inc. bằng một mã ẩn danh (hiện ở Cài đặt &rsaquo; Mã khách hàng), không gắn với tên hay ngày giờ sinh.</li>
+      <li><strong>Thông báo cục bộ &amp; Hẹn giờ chính xác (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> dùng để nhắc Mùng 1, ngày Rằm, ngày lễ, ngày giỗ, sự kiện của bạn, giờ Hoàng Đạo và bản tin sáng. Mọi nhắc nhở do máy tự lên lịch, chạy được khi không có mạng, và tắt cho đến khi bạn bật.</li>
+      <li><strong>Đọc văn bản (TTS hệ thống):</strong> khi bạn nghe đọc bản tin ngày mới, văn bản được chuyển tới bộ đọc giọng nói cài sẵn trên thiết bị Android của bạn.</li>
+      <li><strong>Tín hiệu độ tuổi của Google Play (Play Age Signals):</strong> tại những nơi luật yêu cầu, ứng dụng hỏi Google Play xem có cần xác minh tuổi hoặc phụ huynh phê duyệt hay không. Kết quả chỉ dùng để tuân thủ luật, không được lưu, gửi đi hay dùng cho quảng cáo, phân tích.</li>
     </ul>
 
-    <h2>4. Quyền kiểm soát &amp; Xóa dữ liệu</h2>
-    <p>
-      Vì toàn bộ hồ sơ, sự kiện và địa chỉ văn khấn chỉ nằm trên thiết bị của bạn, bạn có toàn quyền sửa hoặc xóa bất kỳ lúc nào ngay trong ứng dụng, hoặc xóa sạch toàn bộ dữ liệu bằng cách gỡ cài đặt ứng dụng khỏi điện thoại.
-    </p>
+    <h2>4. Chia sẻ, sao chép và xuất lịch do bạn bấm</h2>
+    <ul>
+      <li><strong>Bạn quyết định:</strong> ứng dụng không tự gửi gì. Khung Chia sẻ chỉ mở khi bạn bấm nút, cho xem trước nội dung, và chỉ chuyển nội dung tới ứng dụng bạn chọn (nhắn tin, SMS, email hoặc ứng dụng khác).</li>
+      <li><strong>Nội dung được gửi:</strong> lời hoặc ảnh của kết quả bạn đang xem, kèm liên kết (trong ảnh là mã QR) tới trang cài Nhật Vận trên Google Play.</li>
+      <li><strong>Không ghi trong nội dung chia sẻ:</strong> ngày sinh, giờ sinh, nơi sinh, địa chỉ và tọa độ. Bài văn khấn được chia sẻ với tên và địa chỉ để trống. Ngày tốt đã lưu không kèm tên người được xét và ghi chú.</li>
+      <li><strong>Có thể có trong nội dung chia sẻ:</strong>
+        <ul>
+          <li>Tên trong hồ sơ: ở lá số Tử Vi, Bát Tự, thông tin cá nhân, hợp hôn, hướng nhà và kết quả chọn ngày.</li>
+          <li>Tuổi: ở báo cáo vận năm và kết quả xem người xông đất, nên người nhận biết được năm sinh.</li>
+          <li>Con giáp: ở kết quả chọn ngày, khi lý do chấm điểm nhắc tới tuổi của người được xét.</li>
+          <li>Dữ liệu tính từ ngày giờ sinh: bản mệnh, cục và vị trí các sao (lá số Tử Vi); Nhật Chủ và tỉ lệ ngũ hành (Bát Tự); Nhật Chủ, cục, cung Mệnh và cung Thân (thông tin cá nhân). Người am hiểu, hoặc người dùng phần mềm để đối chiếu, có thể tính ngược ra gần đúng ngày giờ sinh.</li>
+          <li>Kết quả khác tính từ tuổi hoặc lá số (báo cáo vận tháng, hợp hôn, xem tuổi xây nhà): không ghi tuổi, nhưng có thể giúp người nhận thu hẹp khoảng tuổi.</li>
+          <li>Tên và lời chúc bạn đã gõ: ở thiệp chúc Tết.</li>
+        </ul>
+      </li>
+      <li><strong>Sau khi gửi:</strong> nội dung theo chính sách của ứng dụng nhận và người nhận. Chúng tôi không có bản sao và không thể thu hồi.</li>
+      <li><strong>Ảnh tạm:</strong> ảnh gửi thẳng tới một ứng dụng được đặt trong bộ nhớ đệm riêng của Nhật Vận, chỉ ứng dụng bạn chọn được quyền đọc; ảnh cũ hơn 24 giờ bị xóa ở lần chia sẻ ảnh kế tiếp.</li>
+      <li><strong>Bộ nhớ tạm (clipboard):</strong> nội dung được chép khi bạn bấm Sao chép, và khi bạn gửi ảnh tới một ứng dụng nhắn tin không nhận kèm lời, để bạn tự dán. Ứng dụng không đọc bộ nhớ tạm.</li>
+      <li><strong>Thêm vào lịch (tệp <code>.ics</code>):</strong> khi bạn bấm, ứng dụng tạo tệp lịch rồi mở khung chia sẻ của Android để bạn chọn nơi nhận. Tệp có tên sự kiện, ngày giờ và ghi chú của bạn; ngày tốt đã lưu có thêm tên và con giáp của người được xét; ngày giỗ có tên người đã khuất và ngày mất âm lịch. Ứng dụng không xin quyền đọc hay ghi lịch của máy.</li>
+    </ul>
 
-    <h2>5. Đối tượng người dùng</h2>
+    <h2>5. Lưu giữ, bảo mật và xóa dữ liệu</h2>
+    <ul>
+      <li><strong>Lưu giữ:</strong> dữ liệu bạn nhập nằm trên máy cho đến khi bạn xóa hoặc gỡ ứng dụng. Chúng tôi không có bản sao nên không thể khôi phục giúp bạn.</li>
+      <li><strong>Bảo mật:</strong> dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng, Android không cho ứng dụng khác đọc. Kết nối tới Google, RevenueCat và máy chủ bản đồ được mã hóa bằng HTTPS.</li>
+      <li><strong>Tắt sao lưu đám mây (Android Backup):</strong> ứng dụng cấu hình <code>android:allowBackup="false"</code> và loại trừ toàn bộ dữ liệu trong <code>data_extraction_rules.xml</code>, để dữ liệu ngày sinh và gia đình không tự động được sao lưu lên đám mây hoặc chuyển sang thiết bị khác.</li>
+      <li><strong>Xóa:</strong> bạn sửa hoặc xóa từng hồ sơ, sự kiện, ngày giỗ và dòng nhật ký ngay trong ứng dụng. Muốn xóa hết, hãy gỡ ứng dụng hoặc xóa dữ liệu của ứng dụng trong Cài đặt của Android.</li>
+      <li><strong>Dữ liệu quảng cáo và giao dịch</strong> do Google và RevenueCat giữ được lưu và xóa theo chính sách của <a href="https://policies.google.com/privacy" style="color:var(--accent)">Google</a> và <a href="https://www.revenuecat.com/privacy" style="color:var(--accent)">RevenueCat</a>.</li>
+    </ul>
+
+    <h2>6. Đối tượng người dùng</h2>
     <p>
       Ứng dụng dành cho người dùng trưởng thành quan tâm đến văn hóa lịch pháp và phong thủy Á Đông, không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.
     </p>
 
-    <h2>6. Điều khoản sử dụng &amp; Miễn trừ trách nhiệm</h2>
-    <p>
-      Toàn bộ nội dung Tử Vi, Bát Tự, Phong Thủy, Lịch ngày tốt xấu và Văn khấn trong Nhật Vận mang tính chất tham khảo văn hóa truyền thống và chiêm nghiệm cá nhân, không thay thế cho tư vấn y tế, pháp lý hay tài chính chuyên nghiệp.
-    </p>
+    <h2>7. Điều khoản sử dụng &amp; Miễn trừ trách nhiệm</h2>
+    <ul>
+      <li>Toàn bộ nội dung Tử Vi, Bát Tự, Phong Thủy, Lịch ngày tốt xấu và Văn khấn trong Nhật Vận mang tính chất tham khảo văn hóa truyền thống và chiêm nghiệm cá nhân, không thay thế cho tư vấn y tế, pháp lý hay tài chính chuyên nghiệp.</li>
+      <li>Bạn chịu trách nhiệm về lời chúc, ghi chú do mình viết và về nội dung bạn gửi đi. Hãy xem lại nội dung và người nhận trước khi gửi; khi chia sẻ kết quả của người thân, hãy hỏi ý họ trước.</li>
+      <li>Bản đầy đủ nằm trong ứng dụng, ở Cài đặt &rsaquo; Miễn trừ trách nhiệm.</li>
+    </ul>
+
+    <h2>8. Gói VIP, ưu đãi, tự gia hạn và hủy</h2>
+    <ul>
+      <li><strong>Gói VIP Năm</strong> tự động gia hạn mỗi năm theo giá hiển thị trên Google Play cho đến khi bạn hủy.</li>
+      <li><strong>Ưu đãi Ngày Hoàng đạo</strong> chỉ dành cho người mới: trong 30 ngày kể từ lần mở ứng dụng đầu tiên, vào ngày Hoàng đạo, và hết hạn lúc nửa đêm ngày hôm đó. Với VIP Năm, giá ưu đãi chỉ áp dụng cho năm đầu; từ năm thứ hai tính theo giá thường. Ngoài các điều kiện này, ứng dụng hiện giá thường.</li>
+      <li><strong>Cách hủy:</strong> mở Google Play &rsaquo; biểu tượng hồ sơ &rsaquo; Thanh toán và gói thuê bao &rsaquo; Gói thuê bao &rsaquo; Nhật Vận &rsaquo; Hủy, trước ngày gia hạn. Hoặc mở <a href="https://play.google.com/store/account/subscriptions" style="color:var(--accent)">trang quản lý gói thuê bao</a>. Gỡ ứng dụng không tự hủy gói.</li>
+      <li>Sau khi hủy, quyền lợi VIP vẫn dùng đến hết kỳ đã trả. Hoàn tiền theo chính sách của Google Play.</li>
+      <li><strong>VIP Trọn đời</strong> là mua một lần, không gia hạn.</li>
+    </ul>
 
     <div class="contact">
       <strong>Liên hệ &amp; Hỗ trợ quyền riêng tư:</strong><br />
-      Nhà phát triển ứng dụng Nhật Vận &middot; Email: <a href="mailto:cloudfreelabs.support@gmail.com" style="color:var(--accent)">cloudfreelabs.support@gmail.com</a>
+      Nhà phát triển CloudFreeLabs &middot; Email: <a href="mailto:cloudfreelabs.support@gmail.com" style="color:var(--accent)">cloudfreelabs.support@gmail.com</a> &middot; Điện thoại: <a href="tel:+84862607631" style="color:var(--accent)">0862607631</a>
     </div>
   </section>
 
@@ -126,24 +167,91 @@
 
   <section id="en">
     <h2>Privacy Policy &amp; Terms of Use (English)</h2>
+    <p class="meta">Last updated: December 26, 2026 &middot; Applies to the <strong>Nhật Vận</strong> Android app (<code>tuvi.nhatvan.app</code>)</p>
+
+    <h3>1. Overview</h3>
     <p>
-      <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>) is an offline-first Vietnamese &amp; East Asian Lunar Calendar, Destiny Chart (Zi Wei Dou Shu / BaZi), Feng Shui, and Traditional Prayer application.
+      <strong>Nhật Vận</strong> (<code>tuvi.nhatvan.app</code>) is a lunar calendar, Zi Wei Dou Shu and BaZi chart, feng shui and traditional prayer app by the developer CloudFreeLabs.
+      The app <strong>works on the device (offline-first)</strong>: we do not run a server that stores personal information, we do not sell your profiles, and the app never sends them to a third party on its own.
+      Profiles and results leave the app only when you tap Share, Copy or Add to calendar (section 4) or use the read-aloud feature (section 3).
     </p>
+
+    <h3>2. Data you enter (stored on your device only)</h3>
     <ul>
-      <li><strong>On-device storage only:</strong> All birth profiles, family memorial dates, personal events, and prayer details entered by the user are stored strictly locally on the user's device. Android cloud backup and device transfer are disabled (<code>allowBackup="false"</code>). We do not run a backend server to collect personal birth data.</li>
-      <li><strong>Approximate Location:</strong> Requested only when you explicitly tap to detect your current location for birth-longitude calculation; never stored remotely.</li>
-      <li><strong>Third-party services:</strong>
+      <li><strong>Personal and family profiles:</strong> name, gender, birth date and time, birthplace and longitude, used to build charts and find good days.</li>
+      <li><strong>Memorial book, events and prayers:</strong> relatives' names, memorial dates, personal events, saved good days, notes, the family name and address shown in prayer texts.</li>
+      <li><strong>Journal:</strong> notes you write for each profile on the timeline screen.</li>
+      <li><strong>New Year cards:</strong> the recipient's name, your name and the greeting stay in memory while the card screen is open and are not saved.</li>
+      <li><strong>Settings:</strong> language, appearance, avatar, reminder settings, VIP status and the number of uses per day.</li>
+    </ul>
+
+    <h3>3. Device permissions and third-party services</h3>
+    <ul>
+      <li><strong>Approximate location (<code>ACCESS_COARSE_LOCATION</code>):</strong> requested only when you tap the current-location button, to move the birthplace map near you. If you confirm that point as a birthplace, its coordinates are saved in the profile on your device. The app does not send coordinates to us.</li>
+      <li><strong>Birthplace map (<code>INTERNET</code>):</strong> if your version offers the map picker, opening it downloads map tiles for the area you view from MapTiler (OpenStreetMap data). The provider sees your IP address and the area viewed, never your name or birth details.</li>
+      <li><strong>Installed messaging apps:</strong> when you open the Share sheet, the app asks Android whether the apps on a fixed list (Zalo, Messenger, Facebook, WhatsApp, Telegram, Viber, WeChat, LINE, Instagram) are installed, so that it shows only buttons that work. The answer is not stored and not sent anywhere. The app does not request permission to see all installed apps.</li>
+      <li><strong>Google AdMob:</strong> the free tier shows non-personalized ads (<code>nonPersonalizedAds: true</code>) from Google LLC; rewarded videos play only when you choose to watch one. Google's SDK automatically collects and shares with Google the Advertising ID and device identifiers, IP address (which may be used to estimate approximate location), app and ad interactions, and crash and diagnostic data, for advertising, analytics and fraud prevention, under <a href="https://policies.google.com/privacy" style="color:var(--accent)">Google's Privacy Policy</a>. The app never puts your name or birth details in ad requests.</li>
+      <li><strong>In-app purchases (Google Play Billing and RevenueCat):</strong> yearly and lifetime VIP are paid through Google Play. RevenueCat Inc. syncs your VIP status with an anonymous ID (shown in Settings as the customer ID) that is not linked to your name or birth details.</li>
+      <li><strong>Local notifications and exact alarms (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> used to remind you of the 1st and 15th lunar days, festivals, memorial days, your own events, auspicious hours and the morning bulletin. Reminders are scheduled on the device, work without a network, and stay off until you turn them on.</li>
+      <li><strong>Read aloud (system text-to-speech):</strong> when you listen to the daily bulletin, its text is passed to the speech engine installed on your Android device.</li>
+      <li><strong>Play Age Signals:</strong> where the law requires it, the app asks Google Play whether age verification or parental approval is needed. The result is used only for legal compliance; it is not stored, shared, or used for ads or analytics.</li>
+    </ul>
+
+    <h3>4. Sharing, copying and calendar export that you start</h3>
+    <ul>
+      <li><strong>You decide:</strong> the app sends nothing by itself. The Share sheet opens only when you tap a button, shows a preview, and passes the content only to the app you choose (messaging, SMS, email or another app).</li>
+      <li><strong>What is sent:</strong> the text or image of the result you are viewing, with a link (a QR code in images) to Nhật Vận on Google Play.</li>
+      <li><strong>Not stated in shared content:</strong> birth date, birth time, birthplace, address and coordinates. Prayers are shared with names and addresses left blank. Saved good days are shared without the people considered and without your notes.</li>
+      <li><strong>May appear in shared content:</strong>
         <ul>
-          <li><em>OpenStreetMap</em> tiles are fetched when viewing the birth-place map picker.</li>
-          <li><em>Google AdMob</em> serves non-personalized ads (<code>nonPersonalizedAds: true</code>) in the free tier; Google's SDK may process device Advertising ID and diagnostics per Google's Privacy Policy. Birth profile data is never included in ad requests.</li>
-          <li><em>Google Play Billing &amp; RevenueCat</em> process optional VIP subscriptions/lifetime purchases using anonymous app user IDs.</li>
+          <li>Profile names: in the Zi Wei chart, BaZi, personal information, marriage match, house direction and date selection results.</li>
+          <li>Age: in the yearly report and the New Year first-visitor result, so the recipient can tell the birth year.</li>
+          <li>Zodiac animal: in date selection results, when a scoring reason refers to a person's birth sign.</li>
+          <li>Data calculated from the date and time of birth: personal element, bureau and star positions (Zi Wei chart); Day Master and five-element percentages (BaZi); Day Master, bureau, Life Palace and Body Palace (personal information). An experienced reader, or someone using software to compare, may work back to the approximate date and time of birth.</li>
+          <li>Other results calculated from age or the birth chart (month report, marriage match, house-building year): they do not state an age, but may help a recipient narrow it down.</li>
+          <li>The names and greeting you typed: in New Year cards.</li>
         </ul>
       </li>
-      <li><strong>Local Notifications &amp; Exact Alarms:</strong> Used strictly on-device to remind you of lunar dates, memorials, and auspicious hours offline.</li>
-      <li><strong>Data Deletion:</strong> Delete individual records inside the app or uninstall the app to permanently remove all local data.</li>
-      <li><strong>Disclaimer:</strong> All astrological, feng shui, and cultural content is provided for traditional reference and personal reflection only, not as medical, legal, or financial advice.</li>
+      <li><strong>After sending:</strong> the content is governed by the receiving app's policy and by the recipient. We have no copy and cannot recall it.</li>
+      <li><strong>Temporary images:</strong> an image sent directly to an app is placed in Nhật Vận's private cache, and only the app you choose may read it; images older than 24 hours are deleted the next time you share an image.</li>
+      <li><strong>Clipboard:</strong> content is copied when you tap Copy, and when you send an image to a messaging app that does not accept text with it, so that you can paste the text yourself. The app does not read the clipboard.</li>
+      <li><strong>Add to calendar (<code>.ics</code> file):</strong> when you tap it, the app creates a calendar file and opens Android's share sheet so you can choose where it goes. The file contains the event name, date, time and your notes; saved good days also contain the names and zodiac animals of the people considered; memorial days contain the name of the deceased and the lunar date of death. The app does not request permission to read or write your calendar.</li>
     </ul>
-    <p>Contact: <a href="mailto:cloudfreelabs.support@gmail.com" style="color:var(--accent)">cloudfreelabs.support@gmail.com</a></p>
+
+    <h3>5. Retention, security and deletion</h3>
+    <ul>
+      <li><strong>Retention:</strong> data you enter stays on your device until you delete it or uninstall the app. We have no copy, so we cannot restore it for you.</li>
+      <li><strong>Security:</strong> data is kept in the app's private storage, which Android does not let other apps read. Connections to Google, RevenueCat and the map server are encrypted with HTTPS.</li>
+      <li><strong>No cloud backup:</strong> the app sets <code>android:allowBackup="false"</code> and excludes all data in <code>data_extraction_rules.xml</code>, so birth and family data is not automatically backed up to the cloud or moved to another device.</li>
+      <li><strong>Deletion:</strong> edit or delete each profile, event, memorial day and journal entry inside the app. To delete everything, uninstall the app or clear its data in Android Settings.</li>
+      <li><strong>Advertising and purchase data</strong> held by Google and RevenueCat is kept and deleted under the policies of <a href="https://policies.google.com/privacy" style="color:var(--accent)">Google</a> and <a href="https://www.revenuecat.com/privacy" style="color:var(--accent)">RevenueCat</a>.</li>
+    </ul>
+
+    <h3>6. Audience</h3>
+    <p>
+      The app is made for adults interested in East Asian calendar and feng shui culture. It is not directed at children under 13, and we do not knowingly collect children's data.
+    </p>
+
+    <h3>7. Terms of use and disclaimer</h3>
+    <ul>
+      <li>All astrological, feng shui, calendar and prayer content is provided for traditional reference and personal reflection only, not as medical, legal, or financial advice.</li>
+      <li>You are responsible for the greetings and notes you write and for the content you send. Check the content and the recipient before sending, and ask your relatives before sharing their results.</li>
+      <li>The full disclaimer is in the app's Settings, in Vietnamese and Chinese.</li>
+    </ul>
+
+    <h3>8. VIP, offers, renewal and cancellation</h3>
+    <ul>
+      <li><strong>Yearly VIP</strong> renews automatically every year at the price shown on Google Play until you cancel.</li>
+      <li><strong>The auspicious-day offer</strong> is for new users only: within 30 days of first opening the app, on auspicious (Hoàng đạo) days, until midnight of that day. For yearly VIP the offer price applies to the first year only; the regular price applies from the second year. Outside these conditions the app shows the regular price.</li>
+      <li><strong>How to cancel:</strong> open Google Play &rsaquo; profile icon &rsaquo; Payments and subscriptions &rsaquo; Subscriptions &rsaquo; Nhật Vận &rsaquo; Cancel, before the renewal date, or use the <a href="https://play.google.com/store/account/subscriptions" style="color:var(--accent)">subscriptions page</a>. Uninstalling the app does not cancel the plan.</li>
+      <li>After you cancel, VIP stays active until the end of the paid period. Refunds follow Google Play's policy.</li>
+      <li><strong>Lifetime VIP</strong> is a one-time purchase and does not renew.</li>
+    </ul>
+
+    <div class="contact">
+      <strong>Privacy contact:</strong><br />
+      Developer CloudFreeLabs &middot; Email: <a href="mailto:cloudfreelabs.support@gmail.com" style="color:var(--accent)">cloudfreelabs.support@gmail.com</a> &middot; Phone: <a href="tel:+84862607631" style="color:var(--accent)">+84 862 607 631</a>
+    </div>
   </section>
 </main>
 </body>
